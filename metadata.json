@@ -1,0 +1,10 @@
+{
+  "name": "MediSim: Εικονικός Ασθενής",
+  "description": "Μια πλατφόρμα ιατρικής προσομοίωσης όπου μπορείτε να διαγνώσετε εικονικούς ασθενείς με βάση διάφορα νοσήματα.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

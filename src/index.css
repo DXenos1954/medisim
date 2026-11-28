@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-editorial-bg: #F9F7F2;
+  --color-editorial-text: #1A1A1A;
+  --color-editorial-muted: #6E6559;
+  --color-editorial-accent: #8C6D46;
+  --color-editorial-light: #EFECE4;
+  --color-editorial-border: #D6CFC1;
+}
+
+@layer base {
+  body {
+    @apply font-serif bg-editorial-bg text-editorial-text antialiased;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  html,
+  body {
+    background: white !important;
+    overflow: visible !important;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .print-modal-backdrop,
+  .print-modal-container,
+  .print-modal-container * {
+    overflow: visible !important;
+    max-height: none !important;
+  }
+  #cert-print-area,
+  #cert-print-area * {
+    visibility: visible;
+  }
+  #cert-print-area {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0 !important;
+    padding: 28px !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+}
